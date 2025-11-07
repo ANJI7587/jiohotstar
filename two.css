@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0b0c10;
+    color: #ffffff;
+    display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 230px;
+    height: 100vh;
+    background: rgba(255, 255, 255, 0.05);
+    position: fixed;
+    padding-top: 40px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    padding: 14px 25px;
+    font-size: 17px;
+    opacity: 0.8;
+    cursor: pointer;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.sidebar ul li:hover,
+.sidebar ul li.active {
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+    opacity: 1;
+}
+
+/* Help Button */
+.support-btn {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+}
+
+.support-btn button {
+    background: rgba(255, 255, 255, 0.15);
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.support-btn button:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+/* Main Content */
+.content {
+    margin-left: 260px;
+    padding-top: 120px;
+    text-align: center;
+    width: calc(100% - 260px);
+}
+
+.image-box {
+    width: 350px;
+    height: 200px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+}
+
+/* Text */
+.content h1 {
+    margin-top: 25px;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.content p {
+    margin-top: 10px;
+    font-size: 16px;
+    opacity: 0.8;
+}
+
+/* Login Button */
+.login-btn {
+    margin-top: 25px;
+    padding: 12px 40px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    background: linear-gradient(90deg, #0066ff, #ff0080);
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    opacity: 0.9;
+}
